@@ -21,7 +21,7 @@ class Block extends BlockAbstract
      *
      * File names here are the COMPILED .js/.css in build/, not the src/ source files.
      * Every entry below is optional except 'editor_script' — delete the ones you don't need,
-     * and delete the matching src/ file (Laravel Mix only compiles what's actually there).
+     * and delete the matching src/ file (Vite only compiles what's actually there).
      *
      * @var array
      */

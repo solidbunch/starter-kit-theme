@@ -13,6 +13,7 @@ return [
         'assetsUri'           => get_stylesheet_directory_uri() . '/assets/',
         'blocksDir'           => get_stylesheet_directory() . '/blocks/',
         'blocksUri'           => get_stylesheet_directory_uri() . '/blocks/',
+        'viewsDir'            => get_stylesheet_directory() . '/src/views/',
         'blocksIcons'         => '',
         'blocksNamespace'     => 'StarterKitBlocks',
         'blocksCategorySlug'  => 'starter-kit',

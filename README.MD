@@ -116,7 +116,7 @@ npm run watch
    │   └──SetupTheme.php        # Setup theme handlers
    │
    ├── Helper/                  # Helpers classes
-   │   ├──Assets.php            # Helper to work with assets processed by webpack
+   │   ├──Assets.php            # Helper to work with assets processed by Vite
    │   ├──Config.php            # Helper functions for theme configuration
    │   ├──Logger.php            # Logging helper
    │   └──Utils.php             # Other useful functions
@@ -148,7 +148,7 @@ npm run watch
 ── composer.json
 ── screenshot.png
 ── style.css
-── webpack.mix.js
+── vite.config.js
 ── .editorconfig
 ── .gitignore
 ```

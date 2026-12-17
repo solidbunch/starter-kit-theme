@@ -6,8 +6,8 @@ export default class Model {
   /**
    * Set attributes for Main Image
    *
-   * @param {Object}   image
-   * @param {Function} setAttributes
+   * @param {Object}                       image
+   * @param {(attributes: Object) => void} setAttributes
    * @return {void}
    */
   static setMainImage(image, setAttributes) {

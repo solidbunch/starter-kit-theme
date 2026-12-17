@@ -102,8 +102,8 @@ export default class Utils {
   /**
    * Preventing clicking on a link when editing a block
    *
-   * @param {Event}    event
-   * @param {Function} isSelected
+   * @param {Event}   event
+   * @param {boolean} isSelected
    */
   static preventLinkNavigation = (event, isSelected) => {
     if (isSelected) {
@@ -122,6 +122,8 @@ export default class Utils {
     try {
       return new URL(url, window.location.origin).href;
     } catch (error) {
+      // eslint-disable-next-line no-console
+      console.warn('URL is incorrect: ' + error);
       // If the URL is incorrect, return the original URL
       return url;
     }

@@ -119,7 +119,7 @@ following the same view-layer pattern as `page.php`/`front-page.php`/`page-examp
 
 ## Never touch
 
-- `blocks/*`, `Init::loadBlocks()`, the webpack block glob (`webpack.mix.js`), `blocks/CLAUDE.md`,
+- `blocks/*`, `Init::loadBlocks()`, the Vite block input glob (`vite.config.js`), `blocks/CLAUDE.md`,
   `.claude/skills/create-gutenberg-block/`. Verify byte-identical after conversion.
 - `config/common/main.php`, `config/container.php`, `config/dependencies.php`, `src/App.php`,
   `functions.php` — the DI/PSR-4 bootstrap is unchanged (classic templates are a view layer over

@@ -10,6 +10,7 @@ use StarterKit\Helper\Assets;
 use StarterKit\Helper\Config;
 use StarterKit\Exception\ConfigEntryNotFoundException;
 use StarterKit\Helper\Utils;
+use StarterKit\Helper\View;
 
 /**
  * Front End handler
@@ -27,7 +28,7 @@ class Front
     {
         $fonts = Config::get('frontend/preloadFonts');
 
-        if (empty($fonts) || ! is_array($fonts)) {
+        if (empty($fonts) || !is_array($fonts)) {
             return;
         }
 
@@ -106,13 +107,13 @@ class Front
      */
     public static function enqueueThemeAssets(): void
     {
-        /*wp_enqueue_script(
+        wp_enqueue_script(
             'theme-common-script',
             SK_ASSETS_URI . 'build/js/app.js',
             [],
             filemtime(SK_ASSETS_DIR . 'build/js/app.js'),
             ['strategy' => 'defer', 'in_footer' => true]
-        );*/
+        );
 
         if (self::antispamEnabled() === 1) {
             wp_enqueue_script(
@@ -138,6 +139,9 @@ class Front
             'restApiUrl'    => get_rest_url(),
             'restNamespace' => SK_REST_API_NS,
             'restNonce'     => wp_create_nonce('theme_rest_nonce'),
+            'ajaxUrl'       => esc_url(admin_url('admin-ajax.php')),
+            'ajaxNonce'     => wp_create_nonce('theme_ajax_nonce'),
+            'assetsUri'     => SK_ASSETS_URI,
         ];
 
         wp_localize_script('front-vars', 'frontendData', $frontendData);
@@ -231,5 +235,11 @@ class Front
     public static function antispamEnabled()
     {
         return (int)Utils::getOption('forms_antispam', 0);
+    }
+
+
+    public static function addScrollTop()
+    {
+        echo View::load('front/scroll_top');
     }
 }

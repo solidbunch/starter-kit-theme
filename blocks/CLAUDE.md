@@ -29,7 +29,7 @@ not a workaround to remove.
 blocks/MyBlock/         # PascalCase; prefix _ skips auto-discovery
   block.json            # apiVersion 3, name "starter-kit/my-block", category "starter-kit"
   Block.php             # extends BlockAbstract
-  src/                  # SOURCE — compiled by Laravel Mix
+  src/                  # SOURCE — compiled by Vite
     index.jsx           # editor + save logic — ALWAYS present
     style.scss          # frontend + editor styles (optional)
     editor.scss         # editor-only styles (optional)
@@ -253,7 +253,7 @@ rm blocks/debug-block.php   # scratch file — delete it, never commit it
 ## IMPORTANT
 
 - Use global `wp.*` — NEVER `@wordpress/` npm imports: they aren't in this theme's bundle config
-  (Laravel Mix, no `@wordpress/scripts`/dependency-extraction-webpack-plugin), and WordPress core
+  (Vite has no WordPress dependency-extraction setup), and WordPress core
   already loads these packages as `wp.*` on every admin page — importing them from npm would
   bundle a second copy of React/element/etc. into each block's compiled JS instead of reusing the
   one WP already loaded (this is the same reasoning behind WP core's own externals mechanism, see

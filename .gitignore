@@ -49,7 +49,6 @@ vendor
 #composer.lock
 # Same for npm, if we need to use last version of custom package, we shoul ignore lock
 #package-lock.json
-#mix-manifest.json
 
 
 #=============================================================#

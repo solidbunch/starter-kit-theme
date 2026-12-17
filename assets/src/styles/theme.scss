@@ -1,25 +1,25 @@
 @import "utils/bootstrap_utils";
 // all bootstrap
 // @import "bootstrap";
-@import "~bootstrap/scss/root";
-@import "~bootstrap/scss/utilities";
-@import "~bootstrap/scss/reboot";
-@import "~bootstrap/scss/type";
-@import "~bootstrap/scss/containers";
-@import "~bootstrap/scss/grid";
+@import "bootstrap/scss/root";
+@import "bootstrap/scss/utilities";
+@import "bootstrap/scss/reboot";
+@import "bootstrap/scss/type";
+@import "bootstrap/scss/containers";
+@import "bootstrap/scss/grid";
 // Helpers
-@import "~bootstrap/scss/helpers";
+@import "bootstrap/scss/helpers";
 // Utilities
-@import "~bootstrap/scss/utilities/api";
+@import "bootstrap/scss/utilities/api";
 // add card
-@import "~bootstrap/scss/card";
+@import "bootstrap/scss/card";
 //add Forms
-@import "~bootstrap/scss/forms";
-@import "~bootstrap/scss/spinners";
+@import "bootstrap/scss/forms";
+@import "bootstrap/scss/spinners";
 //buttons
-@import "~bootstrap/scss/buttons";
+@import "bootstrap/scss/buttons";
 //add alerts
-@import "~bootstrap/scss/alert";
+@import "bootstrap/scss/alert";
 // Layout
 @import "layout/fonts";
 @import "layout/type";
@@ -27,3 +27,4 @@
 @import "layout/footer";
 @import "layout/all";
 @import "layout/contact-forms-7";
+@import "layout/scroll-top";

@@ -29,17 +29,17 @@ class Block extends BlockAbstract
     protected array $blockAssets
         = [
             'editor_script' => [
-                'file' => 'index.js',
+                'file'         => 'index.js',
                 'dependencies' => ['wp-i18n', 'wp-element', 'wp-blocks', 'wp-components', 'wp-editor'],
             ],
-            'editor_style' => [
-                'file' => 'editor.css',
+            'editor_style'  => [
+                'file'         => 'editor.css',
                 'dependencies' => [],
             ],
-            'style' => [
-                'file' => 'style.css',
+            'style'         => [
+                'file'         => 'style.css',
                 'dependencies' => [],
-            ]
+            ],
         ];
 
     /**
@@ -107,7 +107,7 @@ class Block extends BlockAbstract
 
         // Check $mainImageHeight is empty and recalculate it by ratio
         $mainImageHeight = empty(($mainImageHeight)) && !empty($mainImageRatio)
-            ? $mainImageWidth / $mainImageRatio
+            ? (int)$mainImageWidth / $mainImageRatio
             : $mainImageHeight;
 
         $mqWithWidth = !empty($attributes['srcSet']) && is_array($attributes['srcSet'])
@@ -281,7 +281,15 @@ class Block extends BlockAbstract
                 }
             }
 
-            $img = Img::make($mainImageUrl, $imgAlt, $mainImageWidth, $mainImageHeight, $srcset, $sizes, $lazy);
+            $img = Img::make(
+                $mainImageUrl,
+                $imgAlt,
+                (int)$mainImageWidth,
+                (int)$mainImageHeight,
+                $srcset,
+                $sizes,
+                $lazy
+            );
 
             foreach ($attrs as $attrName => $attrValue) {
                 $img->setAttr($attrName, $attrValue);

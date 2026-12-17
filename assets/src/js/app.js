@@ -1,9 +1,8 @@
-require('bootstrap'); // full bootstrap
-// require('bootstrap/js/src/button'); // single bootstrap component
+import Theme from './FrontComponents/theme';
 
-/*
-$(document).ready(() => {
+window.addEventListener('load', () => {
   new Theme();
-  new headerMenu();
 });
-*/
+
+// eslint-disable-next-line no-console
+console.log('app.js running');

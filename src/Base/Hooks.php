@@ -81,6 +81,9 @@ class Hooks
         /************************************
          *               Back
          ************************************/
+        // enqueue admin assets
+        add_action('admin_enqueue_scripts', [Handlers\Back::class, 'loadBackendJsData']);
+        add_action('admin_enqueue_scripts', [Handlers\Back::class, 'enqueueBackendAssets']);
         add_action('enqueue_block_editor_assets', [Handlers\Back::class, 'enqueueBlockEditorAssets']);
 
         /************************************
@@ -109,6 +112,8 @@ class Hooks
         add_action('wp_head', [Handlers\Analytics::class, 'addAnalyticsHead']);
         // Add Google site verification code to head
         add_action('wp_head', [Handlers\Analytics::class, 'addGoogleSiteVerification']);
+        // Footer
+        add_action('wp_footer', [Handlers\Front::class, 'addScrollTop']);
         // Anti-spam
         add_action('phpmailer_init', [Handlers\Front::class, 'antispamForm']);
         /************************************

@@ -86,7 +86,7 @@ cp -r blocks/_StarterBlock blocks/MyBlock   # PascalCase folder name = the block
 ```
 
 Never edit `_StarterBlock` itself — it's the copy source, excluded from both the PHP autoloader
-and the webpack glob because of its leading underscore.
+and the Vite input glob because of its leading underscore.
 
 ## 2. `block.json`
 
@@ -160,7 +160,7 @@ npm run dev     # fast, unminified — use while iterating
 npm run prod    # before calling it done
 ```
 
-Nothing needs to be told *which* block to compile — `webpack.mix.js` globs every
+Nothing needs to be told *which* block to compile — `vite.config.js` discovers every
 `blocks/!(_)**/src/*` automatically.
 
 ## 10. Verify

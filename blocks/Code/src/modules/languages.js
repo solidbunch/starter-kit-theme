@@ -1,15 +1,23 @@
-const hljs = require('highlight.js/lib/core');
+import hljs from 'highlight.js/lib/core';
+import bash from 'highlight.js/lib/languages/bash';
+import ini from 'highlight.js/lib/languages/ini';
+import json from 'highlight.js/lib/languages/json';
+import javascript from 'highlight.js/lib/languages/javascript';
+import php from 'highlight.js/lib/languages/php';
+import plaintext from 'highlight.js/lib/languages/plaintext';
+import scss from 'highlight.js/lib/languages/scss';
+import yaml from 'highlight.js/lib/languages/yaml';
 
 // Static map of available language modules
 const languageModules = {
-  bash: require('highlight.js/lib/languages/bash'),
-  ini: require('highlight.js/lib/languages/ini'),
-  json: require('highlight.js/lib/languages/json'),
-  javascript: require('highlight.js/lib/languages/javascript'),
-  php: require('highlight.js/lib/languages/php'),
-  plaintext: require('highlight.js/lib/languages/plaintext'),
-  scss: require('highlight.js/lib/languages/scss'),
-  yaml: require('highlight.js/lib/languages/yaml'),
+  bash,
+  ini,
+  json,
+  javascript,
+  php,
+  plaintext,
+  scss,
+  yaml,
 };
 
 // Human-readable language labels for the UI
@@ -26,7 +34,4 @@ languages.forEach(({value}) => {
 // Add 'auto' AFTER registration
 languages.unshift({label: 'auto', value: 'auto'});
 
-module.exports = {
-  hljs,
-  languages,
-};
+export {hljs, languages};

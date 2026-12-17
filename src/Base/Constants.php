@@ -31,5 +31,6 @@ class Constants
         define('SK_BLOCKS_URI', Config::get('blocksUri'));
         define('SK_BLOCKS_NS', Config::get('blocksNamespace'));
         define('SK_BLOCKS_VIEW_DIR', Config::get('blocksViewDir'));
+        define('SK_VIEWS_DIR', Config::get('viewsDir'));
     }
 }

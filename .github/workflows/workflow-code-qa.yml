@@ -9,7 +9,7 @@ on:
 
 env:
   PHP_VERSION: '8.4'
-  NODE_VERSION: '18'
+  NODE_VERSION: '26.15.0'
 
 jobs:
   php-code-sniffer:

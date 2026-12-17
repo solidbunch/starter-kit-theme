@@ -13,7 +13,7 @@ description: >
 # Convert this theme from FSE to classic templates (blocks retained)
 
 **What this does NOT do**: it never removes, edits, or reorganizes `blocks/*`,
-`Handlers\Blocks\Init::loadBlocks()`, the webpack block glob, `blocks/CLAUDE.md`, or the
+`Handlers\Blocks\Init::loadBlocks()`, the Vite block input glob, `blocks/CLAUDE.md`, or the
 `create-gutenberg-block` skill. Gutenberg and the theme's custom blocks are staying — only FSE
 (`templates/*.html`, `parts/*.html`, `patterns/*.php`) goes away, replaced by classic PHP
 templates. The block editor itself stays enabled, but only for post types that opt in (see step 1).

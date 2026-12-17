@@ -38,7 +38,6 @@
 # Lock files — hide from PR diffs / language stats
 composer.lock      linguist-generated
 package-lock.json  linguist-generated
-mix-manifest.json  linguist-generated
 
 # Git meta — never needed outside the repo
 .gitattributes  export-ignore
@@ -54,5 +53,4 @@ phpcs.xml           export-ignore
 webfonts-loader/    export-ignore
 .eslintrc.json      export-ignore
 .stylelintrc.json   export-ignore
-.babelrc            export-ignore
 .editorconfig       export-ignore

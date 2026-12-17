@@ -178,8 +178,8 @@ export default class Handlers {
   /**
    * Show error message on media upload error
    *
-   * @param {Function} createErrorNotice
-   * @param {string}   message
+   * @param {(content: string, options: Object) => Object} createErrorNotice
+   * @param {string}                                       message
    *
    * @return {void}
    */

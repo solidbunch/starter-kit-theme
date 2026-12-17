@@ -28,6 +28,10 @@
   background-color: #f1f1f1 !important;
 }
 
+.cf-container__tabs-item--current button {
+  color: #ff5473;
+}
+
 #carbon_fields_container_theme_settings {
   background: transparent !important;
   border: none !important;

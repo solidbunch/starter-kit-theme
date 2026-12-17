@@ -47,9 +47,9 @@ config/                # Theme config (arrays) + DI container wiring — see arc
 templates/             # FSE page templates (*.html, block markup) — see content-types.md
 parts/                 # FSE template parts: header.html, footer.html — see content-types.md
 patterns/              # Reusable block patterns (*.php, header-comment metadata) — see content-types.md
-assets/                # src/ (js, styles) compiled by Laravel Mix into build/ — see build-and-ci.md
+assets/                # src/ (js, styles) compiled by Vite into build/ — see build-and-ci.md
 tests/                 # PHPUnit, StarterKitTests\ — see build-and-ci.md
-webfonts-loader/        # Font-to-icon-font build inputs for webpack.mix.js
+webfonts-loader/        # Icon-font CSS templates used by build-scripts/build-fonts.js
 ```
 
 ## Hard rules

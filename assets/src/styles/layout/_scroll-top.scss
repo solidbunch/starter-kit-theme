@@ -1,0 +1,51 @@
+.scroll-top {
+  position: fixed;
+  right: 30px;
+  bottom: 25px;
+  width: 45px;
+  height: 45px;
+  cursor: pointer;
+  display: block;
+  border-radius: 100%;
+  box-shadow: inset 0 0 0 0.1rem rgba(130, 132, 136, 0.25);
+  z-index: 999;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(0.75rem);
+  transition: all 0.2s linear, margin-right 0s;
+}
+
+.scroll-top.progress-done {
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.scroll-top-icon {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: $sk-primary1;
+}
+
+.scroll-top > svg path {
+  fill: none;
+}
+
+.scroll-top > svg.progress-circle path {
+  stroke: $sk-primary1;
+  stroke-width: 4;
+  box-sizing: border-box;
+  transition: all 200ms linear;
+}
+
+@media (min-width: 1px) {
+  .scroll-top.progress-done {
+    opacity: 1;
+  }
+}
